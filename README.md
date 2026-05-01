@@ -6,3 +6,5 @@
 
 ## Outline
 
+This CodeBase contains the entire functional program that was used in our MicroMouse for the 
+final assesment in Gregynog
